@@ -3,6 +3,8 @@
 The next generation of sports data, based on IPTC's SportsML and semantic web
 principles.
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## About the IPTC Sport Schema
 
 The IPTC is proud to present the result of years of work: an RDF-based data model

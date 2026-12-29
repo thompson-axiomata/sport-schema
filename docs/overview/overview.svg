@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 803" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">IPTC Sport Schema architecture</title>
+<desc id="d">Core: Competition and events, Competitors, Participation, Membership and sites; Statistics: team sports: Soccer, American football, Basketball, Rugby, Volleyball; Statistics: other sports: All sports, Baseball, Tennis, Motor racing, Esports</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">IPTC Sport Schema</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Competitions, competitors and statistics</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">26 classes · 918 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Core</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Shared by every sport</text>
+<rect x="24" y="359.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="359.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="393.0" font-size="18" fill="#23617a" font-weight="700">Statistics: team</text>
+<text x="46.0" y="416.0" font-size="18" fill="#23617a" font-weight="700">sports</text>
+<text x="46.0" y="439.0" font-size="13" fill="#4c5d69" font-weight="400">One set of properties per</text>
+<text x="46.0" y="457.0" font-size="13" fill="#4c5d69" font-weight="400">sport</text>
+<rect x="24" y="537.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="537.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="571.0" font-size="18" fill="#008881" font-weight="700">Statistics: other</text>
+<text x="46.0" y="594.0" font-size="18" fill="#008881" font-weight="700">sports</text>
+<text x="46.0" y="617.0" font-size="13" fill="#4c5d69" font-weight="400">One set of properties per</text>
+<text x="46.0" y="635.0" font-size="13" fill="#4c5d69" font-weight="400">sport</text>
+<path d="M1175.0 308.0L1175.0 334.5Q1175.0 343.5 1166.0 343.5L836.0 343.5Q827.0 343.5 827.0 334.5L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 308.0L1175.0 334.5Q1175.0 343.5 1166.0 343.5L836.0 343.5Q827.0 343.5 827.0 334.5L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M791.0 308.0L791.0 334.5Q791.0 343.5 782.0 343.5L452.0 343.5Q443.0 343.5 443.0 334.5L443.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M791.0 308.0L791.0 334.5Q791.0 343.5 782.0 343.5L452.0 343.5Q443.0 343.5 443.0 334.5L443.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="955.0" y="332.5" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="348.0" font-size="13" fill="#8a4315" text-anchor="middle">location of</text>
+<rect x="560.7" y="332.5" width="112.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="617.0" y="348.0" font-size="13" fill="#8a4315" text-anchor="middle">governing body</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Competition and events</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >Action</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Event</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >Competition</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Competitors</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >Individual</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >Governing Body</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >Club</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Participation</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Competitor Participation</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Official Participation</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >Associate Participation</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Membership and sites</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Membership</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Site</text>
+<rect x="282.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M282.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="294.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Soccer</text>
+<text x="506.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">75</text>
+<text x="294.0" y="433.0" font-size="13.5" fill="#19242d" >aerials won</text>
+<text x="294.0" y="454.0" font-size="13.5" fill="#19242d" >assists game tying</text>
+<text x="294.0" y="475.0" font-size="13.5" fill="#19242d" >assists game winning</text>
+<rect x="578.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M578.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="590.0" y="402.0" font-size="15" fill="#fff" font-weight="700">American football</text>
+<text x="802.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">250</text>
+<text x="590.0" y="433.0" font-size="13.5" fill="#19242d" >average starting position</text>
+<text x="590.0" y="454.0" font-size="13.5" fill="#19242d" >conversions fourth down</text>
+<text x="590.0" y="475.0" font-size="13.5" fill="#19242d" >conversions fourth down attempts</text>
+<rect x="874.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Basketball</text>
+<text x="1098.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">77</text>
+<text x="886.0" y="433.0" font-size="13.5" fill="#19242d" >assists per game</text>
+<text x="886.0" y="454.0" font-size="13.5" fill="#19242d" >assists total</text>
+<text x="886.0" y="475.0" font-size="13.5" fill="#19242d" >average minutes per game</text>
+<rect x="1170.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1170.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1182.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Rugby</text>
+<text x="1394.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">44</text>
+<text x="1182.0" y="433.0" font-size="13.5" fill="#19242d" >caution points pending</text>
+<text x="1182.0" y="454.0" font-size="13.5" fill="#19242d" >caution points total</text>
+<text x="1182.0" y="475.0" font-size="13.5" fill="#19242d" >cautions pending</text>
+<rect x="1466.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1466.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1478.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Volleyball</text>
+<text x="1690.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">43</text>
+<text x="1478.0" y="433.0" font-size="13.5" fill="#19242d" >aces</text>
+<text x="1478.0" y="454.0" font-size="13.5" fill="#19242d" >aces average per set</text>
+<text x="1478.0" y="475.0" font-size="13.5" fill="#19242d" >attack attempts</text>
+<rect x="282.0" y="557.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M282.0 567.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="294.0" y="580.0" font-size="15" fill="#fff" font-weight="700">All sports</text>
+<text x="506.0" y="580.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">52</text>
+<text x="294.0" y="611.0" font-size="13.5" fill="#19242d" >adjusted score against</text>
+<text x="294.0" y="632.0" font-size="13.5" fill="#19242d" >adjusted score for</text>
+<text x="294.0" y="653.0" font-size="13.5" fill="#19242d" >event standing points</text>
+<rect x="578.0" y="557.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M578.0 567.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="590.0" y="580.0" font-size="15" fill="#fff" font-weight="700">Baseball</text>
+<text x="802.0" y="580.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">115</text>
+<text x="590.0" y="611.0" font-size="13.5" fill="#19242d" >assists</text>
+<text x="590.0" y="632.0" font-size="13.5" fill="#19242d" >at bats</text>
+<text x="590.0" y="653.0" font-size="13.5" fill="#19242d" >at bats per home run</text>
+<rect x="874.0" y="557.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 567.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="580.0" font-size="15" fill="#fff" font-weight="700">Tennis</text>
+<text x="1098.0" y="580.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">49</text>
+<text x="886.0" y="611.0" font-size="13.5" fill="#19242d" >aces</text>
+<text x="886.0" y="632.0" font-size="13.5" fill="#19242d" >break points against</text>
+<text x="886.0" y="653.0" font-size="13.5" fill="#19242d" >break points converted</text>
+<rect x="1170.0" y="557.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1170.0 567.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1182.0" y="580.0" font-size="15" fill="#fff" font-weight="700">Motor racing</text>
+<text x="1394.0" y="580.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">45</text>
+<text x="1182.0" y="611.0" font-size="13.5" fill="#19242d" >bonus</text>
+<text x="1182.0" y="632.0" font-size="13.5" fill="#19242d" >caution flags</text>
+<text x="1182.0" y="653.0" font-size="13.5" fill="#19242d" >caution flags laps</text>
+<rect x="1466.0" y="557.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1466.0 567.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1478.0" y="580.0" font-size="15" fill="#fff" font-weight="700">Esports</text>
+<text x="1690.0" y="580.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="1478.0" y="611.0" font-size="13.5" fill="#19242d" >ADR</text>
+<text x="1478.0" y="632.0" font-size="13.5" fill="#19242d" >FKdiff</text>
+<text x="1478.0" y="653.0" font-size="13.5" fill="#19242d" >KAST</text>
+<text x="46.0" y="727.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 723.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="727.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="727.0" font-size="13" fill="#4c5d69" >Numbers count terms: classes, relations and individuals.</text>
+<path d="M24 747.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="775.0" font-size="13" fill="#4c5d69" >Source: IPTC Sport Schema, repository main branch</text>
+</svg>
