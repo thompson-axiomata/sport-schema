@@ -1,3 +1,35 @@
+## IPTC Sport Schema · Independent study guide
+
+[Explore IPTC Sport Schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#sport-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sport/) · [Publisher resource](https://sportschema.org/)
+
+1.1 · IPTC. The core module. Statistics modules for each sport are separate files. [Publisher download](https://raw.githubusercontent.com/iptc/sport-schema/0e77bf8678f3702fe81c28673bede35efe47d633/ontologies/iptc-sport-ontology.ttl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/sport-schema/"><img src="https://raw.githubusercontent.com/thompson-axiomata/sport-schema/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of IPTC Sport Schema, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/sport-schema/) · 25 classes, 92 properties |
+| **Persistent IRI** | <https://sportschema.org/ontologies/main/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/sport> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/sport/> |
+| **License** | [CC BY 4.0](https://raw.githubusercontent.com/iptc/sport-schema/0e77bf8678f3702fe81c28673bede35efe47d633/ontologies/iptc-sport-ontology.ttl) |
+
+Describe a match, its teams and its results with terms that hold across sports.
+
+```mermaid
+flowchart LR
+    A["Team"] -->|"competes in"| B["Match"]
+    B -->|"has result"| C["Final score"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [iptc/sport-schema](https://github.com/iptc/sport-schema) at [`0e77bf8678`](https://github.com/iptc/sport-schema/commit/0e77bf8678f3702fe81c28673bede35efe47d633). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/sport-schema/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=sport-schema">Book a call</a></p>
+
+---
+
 # IPTC Sport Schema
 
 The next generation of sports data, based on IPTC's SportsML and semantic web
