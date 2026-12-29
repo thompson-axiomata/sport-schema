@@ -1,8 +1,12 @@
-## IPTC Sport Schema · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> IPTC Sport Schema · Independent study guide
 
 [Explore IPTC Sport Schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#sport-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sport/) · [Publisher resource](https://sportschema.org/)
 
 1.1 · IPTC. The core module. Statistics modules for each sport are separate files. [Publisher download](https://raw.githubusercontent.com/iptc/sport-schema/0e77bf8678f3702fe81c28673bede35efe47d633/ontologies/iptc-sport-ontology.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="IPTC Sport Schema architecture: core, statistics: team sports, statistics: other sports"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/sport-schema/"><img src="https://raw.githubusercontent.com/thompson-axiomata/sport-schema/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of IPTC Sport Schema, vocabulary"></a></p>
 
